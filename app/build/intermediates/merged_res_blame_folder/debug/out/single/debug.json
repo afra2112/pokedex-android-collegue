@@ -1,0 +1,86 @@
+[
+    {
+        "merged": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-merged_res-32:\\drawable_bg_card.xml.flat",
+        "source": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-main-34:\\drawable\\bg_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-merged_res-32:\\layout_ventana_presentacion.xml.flat",
+        "source": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-main-34:\\layout\\ventana_presentacion.xml"
+    },
+    {
+        "merged": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-merged_res-32:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-main-34:\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-merged_res-32:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-main-34:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-merged_res-32:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-main-34:\\mipmap-xxxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-merged_res-32:\\drawable_bg_button_primary.xml.flat",
+        "source": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-main-34:\\drawable\\bg_button_primary.xml"
+    },
+    {
+        "merged": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-merged_res-32:\\layout_ventana_formulario.xml.flat",
+        "source": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-main-34:\\layout\\ventana_formulario.xml"
+    },
+    {
+        "merged": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-merged_res-32:\\drawable_bg_button_exit.xml.flat",
+        "source": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-main-34:\\drawable\\bg_button_exit.xml"
+    },
+    {
+        "merged": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-merged_res-32:\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-main-34:\\mipmap-hdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-merged_res-32:\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-main-34:\\mipmap-xxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-merged_res-32:\\layout_ventana_confirmacion.xml.flat",
+        "source": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-main-34:\\layout\\ventana_confirmacion.xml"
+    },
+    {
+        "merged": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-merged_res-32:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-main-34:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-merged_res-32:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-main-34:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-merged_res-32:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-main-34:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-merged_res-32:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-main-34:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "com.example.pokedextarea.app-merged_res-32:/layout_ventana_presentacion.xml.flat",
+        "source": "com.example.pokedextarea.app-main-34:/layout/ventana_presentacion.xml"
+    },
+    {
+        "merged": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-merged_res-32:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-main-34:\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-merged_res-32:\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-main-34:\\mipmap-mdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-merged_res-32:\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-main-34:\\mipmap-xhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-merged_res-32:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-main-34:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-merged_res-32:\\drawable_bg_input.xml.flat",
+        "source": "C:\\Users\\Andres\\.gradle\\daemon\\8.4\\com.example.pokedextarea.app-main-34:\\drawable\\bg_input.xml"
+    }
+]

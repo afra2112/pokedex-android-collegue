@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="@color/poke_yellow">
+
+    <TextView
+        android:id="@+id/tvAppName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pokedex"
+        android:textSize="52sp"
+        android:textStyle="bold"
+        android:textColor="@color/poke_blue"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:id="@+id/tvSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Registrate como entrenador Pokemon"
+        android:textSize="15sp"
+        android:textColor="@color/poke_dark_blue"
+        android:gravity="center"
+        android:layout_marginBottom="40dp" />
+
+    <ImageView
+        android:id="@+id/ivPortada"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:scaleType="fitCenter"
+        android:contentDescription="Pikachu"
+        android:layout_marginBottom="48dp" />
+
+    <Button
+        android:id="@+id/btnComenzar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Comenzar"
+        android:textSize="18sp"
+        android:textColor="@color/white"
+        android:background="@drawable/bg_button_primary"
+        android:stateListAnimator="@null"
+        android:textAllCaps="false" />
+
+</LinearLayout>

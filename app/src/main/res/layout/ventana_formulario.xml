@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    VENTANA 2 — FORMULARIO DE INSCRIPCION
+    ════════════════════════════════════════════════════
+    Layout: LinearLayout vertical dentro de ScrollView
+    (ScrollView permite desplazarse si el contenido no cabe)
+
+    Componentes presentes:
+      [1] EditText   — nombre del entrenador   (etNombre)
+      [2] EditText   — edad                    (etEdad)
+      [3] EditText   — ciudad de origen        (etCiudad)
+      [4] RadioGroup — region Pokemon          (rgRegion)
+               RadioButton Kanto
+               RadioButton Johto
+               RadioButton Hoenn
+               RadioButton Sinnoh
+      [5] CheckBox   — tiene Pokedex           (cbPokedex)
+      [6] CheckBox   — acepta terminos         (cbTerminos)
+      [7] Button     — "Registrarse"           (btnRegistrarse)
+
+    ESPECIFICACION: "La informacion NO se guarda en BD,
+    se pasa a la siguiente ventana" -> se cumple via Intent.putExtra()
+    ════════════════════════════════════════════════════
+-->
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gray_light">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Encabezado -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Inscripcion de Entrenador"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/poke_blue"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Linea decorativa amarilla -->
+        <View
+            android:layout_width="56dp"
+            android:layout_height="4dp"
+            android:background="@color/poke_yellow"
+            android:layout_marginBottom="24dp" />
+
+        <!-- ─────────────────────────────────────── -->
+        <!-- SECCION: Datos personales               -->
+        <!-- ─────────────────────────────────────── -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DATOS PERSONALES"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:textColor="@color/poke_blue"
+            android:letterSpacing="0.1"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Etiqueta nombre -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nombre del entrenador *"
+            android:textSize="13sp"
+            android:textColor="@color/gray_text"
+            android:layout_marginBottom="6dp" />
+
+        <!-- ── [COMPONENTE 1] EditText: nombre ── -->
+        <EditText
+            android:id="@+id/etNombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ej: Ash Ketchum"
+            android:inputType="textPersonName"
+            android:padding="14dp"
+            android:background="@drawable/bg_input"
+            android:textSize="15sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Etiqueta edad -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Edad *"
+            android:textSize="13sp"
+            android:textColor="@color/gray_text"
+            android:layout_marginBottom="6dp" />
+
+        <!-- ── [COMPONENTE 2] EditText: edad ── -->
+        <EditText
+            android:id="@+id/etEdad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ej: 10"
+            android:inputType="number"
+            android:padding="14dp"
+            android:background="@drawable/bg_input"
+            android:textSize="15sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Etiqueta ciudad -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ciudad de origen *"
+            android:textSize="13sp"
+            android:textColor="@color/gray_text"
+            android:layout_marginBottom="6dp" />
+
+        <!-- ── [COMPONENTE 3] EditText: ciudad ── -->
+        <EditText
+            android:id="@+id/etCiudad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ej: Pueblo Paleta"
+            android:inputType="textCapWords"
+            android:padding="14dp"
+            android:background="@drawable/bg_input"
+            android:textSize="15sp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- ─────────────────────────────────────── -->
+        <!-- SECCION: Region Pokemon (RadioButtons)  -->
+        <!-- ─────────────────────────────────────── -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="REGION POKEMON *"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:textColor="@color/poke_blue"
+            android:letterSpacing="0.1"
+            android:layout_marginBottom="10dp" />
+
+        <!--
+            ── [COMPONENTE 4] RadioGroup con RadioButtons ──
+            RadioGroup garantiza seleccion exclusiva:
+            solo uno puede estar seleccionado a la vez.
+            getCheckedRadioButtonId() devuelve -1 si ninguno esta seleccionado.
+        -->
+        <RadioGroup
+            android:id="@+id/rgRegion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp">
+
+            <RadioButton
+                android:id="@+id/rbKanto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Kanto"
+                android:textSize="15sp"
+                android:textColor="@color/black"
+                android:buttonTint="@color/poke_blue"
+                android:paddingStart="8dp"
+                android:paddingLeft="8dp"
+                android:layout_marginBottom="6dp" />
+
+            <RadioButton
+                android:id="@+id/rbJohto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Johto"
+                android:textSize="15sp"
+                android:textColor="@color/black"
+                android:buttonTint="@color/poke_blue"
+                android:paddingStart="8dp"
+                android:paddingLeft="8dp"
+                android:layout_marginBottom="6dp" />
+
+            <RadioButton
+                android:id="@+id/rbHoenn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hoenn"
+                android:textSize="15sp"
+                android:textColor="@color/black"
+                android:buttonTint="@color/poke_blue"
+                android:paddingStart="8dp"
+                android:paddingLeft="8dp"
+                android:layout_marginBottom="6dp" />
+
+            <RadioButton
+                android:id="@+id/rbSinnoh"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sinnoh"
+                android:textSize="15sp"
+                android:textColor="@color/black"
+                android:buttonTint="@color/poke_blue"
+                android:paddingStart="8dp"
+                android:paddingLeft="8dp" />
+
+        </RadioGroup>
+
+        <!-- ─────────────────────────────────────── -->
+        <!-- SECCION: CheckBoxes                     -->
+        <!-- ─────────────────────────────────────── -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PREFERENCIAS"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:textColor="@color/poke_blue"
+            android:letterSpacing="0.1"
+            android:layout_marginBottom="10dp" />
+
+        <!--
+            ── [COMPONENTE 5] CheckBox: tiene Pokedex ──
+            CheckBox de preferencia (no obligatoria).
+            Su estado (true/false) se pasa via Intent.
+        -->
+        <CheckBox
+            android:id="@+id/cbPokedex"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ya tengo una Pokedex"
+            android:textSize="15sp"
+            android:textColor="@color/black"
+            android:buttonTint="@color/poke_blue"
+            android:layout_marginBottom="10dp" />
+
+        <!--
+            ── [COMPONENTE 6] CheckBox: acepta terminos ──
+            CheckBox OBLIGATORIA: el boton "Registrarse" valida
+            que este marcada antes de continuar.
+        -->
+        <CheckBox
+            android:id="@+id/cbTerminos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Acepto los terminos y condiciones del Torneo Pokemon"
+            android:textSize="14sp"
+            android:textColor="@color/black"
+            android:buttonTint="@color/poke_blue"
+            android:layout_marginBottom="32dp" />
+
+        <!--
+            ── [COMPONENTE 7] Button: registrarse ──
+            Llama a registrar() en VentanaFormulario.java.
+            ESPECIFICACION: "La informacion se pasa a la siguiente ventana"
+            -> registrar() empaqueta todo en un Intent y llama startActivity()
+        -->
+        <Button
+            android:id="@+id/btnRegistrarse"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Registrarse"
+            android:textSize="17sp"
+            android:textColor="@color/white"
+            android:background="@drawable/bg_button_primary"
+            android:stateListAnimator="@null"
+            android:textAllCaps="false" />
+
+    </LinearLayout>
+</ScrollView>

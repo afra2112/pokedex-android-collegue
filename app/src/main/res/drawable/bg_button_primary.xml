@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fondo del boton principal azul con ripple al tocar.
+    El ripple es el efecto de onda Material que sale del punto de toque.
+    La mascara (mask) define la forma del recorte de la onda.
+-->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#1F3D7DCA">
+    <item android:id="@android:id/mask">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFF"/>
+            <corners android:radius="10dp"/>
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/poke_blue"/>
+            <corners android:radius="10dp"/>
+        </shape>
+    </item>
+</ripple>

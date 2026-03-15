@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta de colores del proyecto Pokemon -->
+    <color name="poke_yellow">#FFCB05</color>
+    <color name="poke_blue">#3D7DCA</color>
+    <color name="poke_red">#CC0000</color>
+    <color name="poke_dark_blue">#1A3A6A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray_text">#555555</color>
+    <color name="gray_border">#DDDDDD</color>
+    <color name="ic_launcher_background">#FFCB05</color>
+</resources>

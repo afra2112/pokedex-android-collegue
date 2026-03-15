@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+        PERMISO DE INTERNET
+        Requerido para:
+          1. Glide descargue la imagen de Pikachu en la ventana de presentacion
+          2. HttpURLConnection consuma la PokeAPI en la ventana de confirmacion
+        Sin esta linea, Android bloquea cualquier conexion de red.
+    -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PokedexTarea">
+
+        <!--
+            VENTANA 1 — PRESENTACION
+            exported="true"  -> el sistema puede lanzarla desde el icono del launcher
+            intent-filter    -> la convierte en el punto de entrada de la app
+        -->
+        <activity
+            android:name=".VentanaPresentacion"
+            android:exported="true"
+            android:label="PokedexTarea">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!--
+            VENTANA 2 — FORMULARIO DE INSCRIPCION
+            exported="false" -> solo la app puede abrirla, no otras apps
+        -->
+        <activity
+            android:name=".VentanaFormulario"
+            android:exported="false"
+            android:label="Formulario de Inscripcion" />
+
+        <!--
+            VENTANA 3 — ACEPTACION / CONFIRMACION
+            exported="false" -> solo la app puede abrirla
+        -->
+        <activity
+            android:name=".VentanaConfirmacion"
+            android:exported="false"
+            android:label="Confirmacion" />
+
+    </application>
+</manifest>

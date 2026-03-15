@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    VENTANA 3 — ACEPTACION DE INSCRIPCION
+    ════════════════════════════════════════════════════
+    ESPECIFICACION: "Debe mostrar los datos insertados
+    y seleccionados por el usuario en el formulario"
+
+    Muestra:
+      - Nombre, edad y ciudad (de los EditText)
+      - Region seleccionada (del RadioGroup)
+      - Si tiene Pokedex (del CheckBox cbPokedex)
+      - Datos del primer Pokemon de la PokeAPI (Bulbasaur)
+
+    Componentes:
+      - Multiples TextView con los datos del entrenador
+      - ImageView con sprite del Pokemon (cargado con Glide)
+      - Button "Salir" que llama finishAffinity()
+    ════════════════════════════════════════════════════
+-->
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gray_light">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Encabezado de confirmacion -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Inscripcion Exitosa!"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="@color/poke_blue"
+            android:layout_marginBottom="4dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="3dp"
+            android:background="@color/poke_yellow"
+            android:layout_marginBottom="20dp" />
+
+        <!-- ═══════════════════════════════════ -->
+        <!-- TARJETA: Datos del entrenador       -->
+        <!-- ═══════════════════════════════════ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TUS DATOS"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="@color/poke_blue"
+                android:letterSpacing="0.1"
+                android:layout_marginBottom="14dp" />
+
+            <!--
+                Estos 6 TextViews se rellenan dinamicamente en
+                VentanaConfirmacion.java con los datos del Intent:
+                  tvNombre  <- intent.getStringExtra("nombre")
+                  tvEdad    <- intent.getStringExtra("edad")
+                  tvCiudad  <- intent.getStringExtra("ciudad")
+                  tvRegion  <- intent.getStringExtra("region")
+                  tvPokedex <- intent.getBooleanExtra("tienePokedex", false)
+                  tvTerminos <- siempre "Aceptados" (solo llega si marco)
+            -->
+            <TextView
+                android:id="@+id/tvNombre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nombre: ---"
+                android:textSize="16sp"
+                android:textColor="@color/black"
+                android:drawablePadding="8dp"
+                android:layout_marginBottom="10dp" />
+
+            <View android:layout_width="match_parent" android:layout_height="1dp"
+                android:background="@color/gray_border" android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:id="@+id/tvEdad"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Edad: ---"
+                android:textSize="16sp"
+                android:textColor="@color/black"
+                android:layout_marginBottom="10dp" />
+
+            <View android:layout_width="match_parent" android:layout_height="1dp"
+                android:background="@color/gray_border" android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:id="@+id/tvCiudad"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Ciudad: ---"
+                android:textSize="16sp"
+                android:textColor="@color/black"
+                android:layout_marginBottom="10dp" />
+
+            <View android:layout_width="match_parent" android:layout_height="1dp"
+                android:background="@color/gray_border" android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:id="@+id/tvRegion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Region: ---"
+                android:textSize="16sp"
+                android:textColor="@color/black"
+                android:layout_marginBottom="10dp" />
+
+            <View android:layout_width="match_parent" android:layout_height="1dp"
+                android:background="@color/gray_border" android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:id="@+id/tvPokedex"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tiene Pokedex: ---"
+                android:textSize="16sp"
+                android:textColor="@color/black"
+                android:layout_marginBottom="10dp" />
+
+            <View android:layout_width="match_parent" android:layout_height="1dp"
+                android:background="@color/gray_border" android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:id="@+id/tvTerminos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Terminos: ---"
+                android:textSize="16sp"
+                android:textColor="@color/black" />
+
+        </LinearLayout>
+
+        <!-- ═══════════════════════════════════ -->
+        <!-- TARJETA: Pokemon asignado           -->
+        <!-- ═══════════════════════════════════ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:background="@drawable/bg_card"
+            android:padding="16dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TU POKEMON INICIAL"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="@color/poke_blue"
+                android:letterSpacing="0.1"
+                android:layout_marginBottom="16dp" />
+
+            <!--
+                ImageView del Pokemon.
+                Se carga con Glide desde la URL que devuelve la PokeAPI.
+                Mientras carga muestra placeholder; si falla muestra error icon.
+            -->
+            <ImageView
+                android:id="@+id/ivPokemon"
+                android:layout_width="170dp"
+                android:layout_height="170dp"
+                android:scaleType="fitCenter"
+                android:contentDescription="Pokemon inicial"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Nombre del Pokemon (rellenado con JSON "name") -->
+            <TextView
+                android:id="@+id/tvPokemonNombre"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cargando Pokemon..."
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/poke_blue"
+                android:layout_marginBottom="6dp" />
+
+            <!-- Tipo(s) del Pokemon (rellenado con JSON "types") -->
+            <TextView
+                android:id="@+id/tvPokemonTipo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tipo: ---"
+                android:textSize="15sp"
+                android:textColor="@color/gray_text" />
+
+        </LinearLayout>
+
+        <!--
+            BOTON "SALIR"
+            ESPECIFICACION: "Incluir un boton para salir de la APP
+            que implemente la funcionalidad de detener la APP y salir"
+
+            Implementacion: finishAffinity()
+            - finish() solo cerraria esta Activity y volveria al formulario
+            - finishAffinity() cierra TODAS las Activities de la app
+              en el back stack, terminando la aplicacion por completo.
+        -->
+        <Button
+            android:id="@+id/btnSalir"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Salir de la Aplicacion"
+            android:textSize="17sp"
+            android:textColor="@color/white"
+            android:background="@drawable/bg_button_exit"
+            android:stateListAnimator="@null"
+            android:textAllCaps="false" />
+
+    </LinearLayout>
+</ScrollView>

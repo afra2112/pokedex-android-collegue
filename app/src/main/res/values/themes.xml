@@ -1,0 +1,19 @@
+<resources>
+    <!--
+        Tema principal de la app.
+        Hereda de MaterialComponents para poder usar
+        Button, TextInputLayout y demas componentes Material.
+        "DarkActionBar" muestra la barra de titulo superior en cada ventana.
+    -->
+    <style name="Theme.PokedexTarea" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <!-- Color de la ActionBar y elementos primarios -->
+        <item name="colorPrimary">@color/poke_blue</item>
+        <item name="colorPrimaryVariant">@color/poke_dark_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Color de acentos secundarios -->
+        <item name="colorSecondary">@color/poke_yellow</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <!-- Barra de estado (reloj, señal) -->
+        <item name="android:statusBarColor">@color/poke_blue</item>
+    </style>
+</resources>
